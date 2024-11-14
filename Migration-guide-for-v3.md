@@ -10,6 +10,12 @@ Here's the list of breaking changes between in v3
 - Response will contain `headers` instead of `responseHeaders`.
 - Response will contain `isIdempotencyReplayed` field instead of `isIdempotencyReplayed()` method.
 
+## Upgrade to v3
+
+```
+npm install chargebee@^3
+```
+
 ## Code samples
 
 ### Instantiation
